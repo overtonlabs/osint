@@ -7,6 +7,10 @@ recorded by date.
 
 ## [Unreleased]
 
+### Added
+- UserSearch homepage in Popular Web Tools by Use Case, with public/premium
+  data scope and account/payment requirements.
+
 ## [2026-09-01]
 
 ### Added
